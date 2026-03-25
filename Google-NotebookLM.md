@@ -1,3 +1,5 @@
+![logo](https://notebooklm.google.com/_/static/branding/v5/dark_mode/notebook-logo.svg)
+
 ## What is NotebookLM?
 *NotebookLM* is *Google*’s AI-powered research and note-taking assistant.
 
@@ -13,5 +15,7 @@ Key ideas:
 - **Studio:** You can apply a set of tools like *Audio Overview* to generate multi-media content based on your sources.
 
 In short, it is best for "understand my sources quickly," not general-purpose browsing.
+
+> ![Studio Tools](nblm-studio.png)
 
 It also enables you to define knowledge bases that can be used in Gemini to augment your context (via the `+` button). This way, you can go beyond the tools offered by "Studio", e.g. use *Canvas* to create something rooted in your notebook's sources.
