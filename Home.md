@@ -7,4 +7,5 @@
 ## Practical Tips & Tricks for Daily Use
 
 ## Knowledge Base
+* [[Google NotebookLM]]
 * [[Google Gemini Gems]]

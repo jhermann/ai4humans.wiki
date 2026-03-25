@@ -1,0 +1,17 @@
+## What is NotebookLM?
+*NotebookLM* is *Google*’s AI-powered research and note-taking assistant.
+
+It lets you upload your own sources (like PDFs, Google Docs, web links, notes, slides),
+then asks and answers questions grounded in those sources instead of the open web.
+
+Key ideas:
+
+- **Source-grounded chat:** Answers are based on your uploaded material.
+- **Citations:** It points to where information came from in your sources.
+- **Summarization:** Creates summaries, study guides, FAQs, and outlines.
+- **Synthesis:** Compares ideas across multiple documents.
+- **Studio:** You can apply a set of tools like *Audio Overview* to generate multi-media content based on your sources.
+
+In short, it is best for "understand my sources quickly," not general-purpose browsing.
+
+It also enables you to define knowledge bases that can be used in Gemini to augment your context (via the `+` button). This way, you can go beyond the tools offered by "Studio", e.g. use *Canvas* to create something rooted in your notebook's sources.
