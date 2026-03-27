@@ -1,6 +1,8 @@
 <!-- AGENTS.md Behaviour Markdown File -->
 [AGENTS.md](https://github.com/agentsmd/agents.md) is a simple markdown file in a repo that tells AI coding agents how to behave and work with that specific codebase, similar to a README but written for tools instead of humans. It is part of [agentic AI](https://github.blog/tag/agentic-ai/).
 
+![Overview Info Graphics](overview-agents-md.png)
+
 ## Purpose
 
 - Acts as a **single** predictable place where agents look for project-specific instructions, instead of guessing from scattered docs.
