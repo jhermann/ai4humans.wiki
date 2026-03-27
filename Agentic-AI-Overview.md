@@ -1,5 +1,7 @@
 *Agentic AI* refers to artificial intelligence systems that act as autonomous “agents” capable of understanding goals, planning steps, and taking actions with little or no ongoing human supervision.  These systems blend LLM reasoning with tools, APIs, and workflows so they can perceive context, choose actions, and adapt over time.
 
+![Overview Info Graphics](overview-agentic-ai.png)
+
 ## Core idea
 Agentic AI goes beyond simple “answer‑to‑prompt” behavior: an agent receives a goal (for example, “close a sales opportunity” or “fix a server outage”), then breaks it into sub‑tasks, calls tools, and executes actions across apps or systems to achieve that goal.  In practice this looks like an AI that can schedule meetings, process documents, or manage customer‑support tickets end‑to‑end, adjusting as conditions change.
 
