@@ -7,6 +7,10 @@
 ## Practical Tips & Tricks for Daily Use
 
 ## Knowledge Base
+
+### Agentic AI
 * [[AGENTS.md Behaviour Markdown File]]
+
+### Tools and Platforms
 * [[Google NotebookLM]]
 * [[Google Gemini Gems]]
