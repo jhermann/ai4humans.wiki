@@ -7,5 +7,6 @@
 ## Practical Tips & Tricks for Daily Use
 
 ## Knowledge Base
+* [[AGENTS.md Behaviour Markdown File]]
 * [[Google NotebookLM]]
 * [[Google Gemini Gems]]
