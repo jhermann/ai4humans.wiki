@@ -15,4 +15,4 @@
 ### Tools and Platforms
 * [[Google NotebookLM]]
 * [[Google Gemini Gems]]
-* [[Copilot SKILL.md: Predefined Agent Behavior]]
+* [[Copilot SKILL.md • Predefined Agent Behavior]]
