@@ -9,6 +9,7 @@
 ## Knowledge Base
 
 ### Agentic AI
+* [[Agentic AI Overview]]
 * [[AGENTS.md Behaviour Markdown File]]
 
 ### Tools and Platforms
