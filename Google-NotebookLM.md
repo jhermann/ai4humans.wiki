@@ -22,4 +22,5 @@ It also enables you to define knowledge bases that can be used in Gemini to augm
 
 ## Related Resources
 
+ - Style: [Roblox / Roadblocks Cartoon-style 3D World](https://github.com/jhermann/ai4humans/blob/main/visuals/roblox-style.md#slides-roblox--roadblocks-cartoon-style-3d-world)
  - [Making Graphic Novels with NotebookLM : r/notebooklm](https://www.reddit.com/r/notebooklm/comments/1sbfxrf/making_graphic_novels_with_notebooklm/) • 90 min webinar video.
