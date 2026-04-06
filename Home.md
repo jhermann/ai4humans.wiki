@@ -16,3 +16,7 @@
 * [[Google NotebookLM]]
 * [[Google Gemini Gems]]
 * [[Copilot SKILL.md • Predefined Agent Behavior]]
+
+## Repository Resources
+
+* [Short & Sweet Style Prompts](https://github.com/jhermann/ai4humans/blob/main/visuals/style-prompts.md#short--sweet-style-prompts)
