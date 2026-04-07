@@ -19,4 +19,6 @@
 
 ## Repository Resources
 
-* [Short & Sweet Style Prompts](https://github.com/jhermann/ai4humans/blob/main/visuals/style-prompts.md#short--sweet-style-prompts)
+* [AI Glossary](https://github.com/jhermann/ai4humans/blob/main/glossary.md)
+* [AI Tools & Services Inventory](https://github.com/jhermann/ai4humans/blob/main/tools.md)
+* [Visual Style Prompts](https://github.com/jhermann/ai4humans/blob/main/visuals/README.md)
