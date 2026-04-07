@@ -13,3 +13,15 @@ Agentic AI goes beyond simple “answer‑to‑prompt” behavior: an agent rece
 
 ## How it differs from “normal” AI
 Traditional AI (including most GenAI assistants) mainly analyzes or generates content when explicitly prompted.  Agentic AI adds a persistent “agent loop” (perceive → reason → act → learn) so the system can operate continuously in complex, multi‑step workflows without needing a human to guide each step.
+
+## [Nate B Jones](https://www.youtube.com/@NateBJones) on Agentic AI
+
+### Agent Classifications
+Nate groups agents into four practical models. Each model makes a different trade-off between control, convenience, scale, and trust.
+
+| Model | What it means | Best for | Main trade-off | Example |
+| --- | --- | --- | --- | --- |
+| **Sovereignty**<br /> (self-hosted/local) | Runs on your own machine with your own keys and infrastructure. | Maximum control and data ownership. | Highest setup, maintenance, and security responsibility. | Local/self-hosted stacks |
+| **Delegation**<br /> (cloud outcomes) | You provide the goal; the cloud agent plans and executes tasks. | Fast results with minimal setup. | Less direct control over execution and data handling. | **Perplexity Computer** |
+| **Distribution**<br /> (consumer scale) | Built into large ecosystems and delivered to huge user bases. | Broad reach and easy adoption. | Users must trust platform-level data practices. | **Meta** |
+| **Safety**<br /> (single-threaded/trusted) | Prioritizes predictable behavior and reliability over flexibility. | Regulated or trust-sensitive workflows. | Fewer advanced customizations and orchestration options. | **Anthropic Dispatch** |
