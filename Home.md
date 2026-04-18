@@ -10,6 +10,7 @@
 
 ### Agentic AI
 * [[Agentic AI Overview]]
+* [[Periodic Table of Al Elements]]
 * [[AGENTS.md Behaviour Markdown File]]
 
 ### Tools and Platforms
