@@ -2,6 +2,8 @@
 
 The "Periodic Table of AI Elements" is a framework designed for entrepreneurs to diagnose AI problems and build scalable systems by understanding the eight distinct layers of the AI ecosystem. It organizes key elements, models, and concepts in artificial intelligence.
 
+> *Source:* 🎦 [You're Learning AI Wrong. Here's The Cheat Sheet](https://www.youtube.com/watch?v=Zd8dA7bijzo) by [AI Founders](https://www.youtube.com/@AIFoundersHQ)
+
 **Contents**
 
 - [Overview](#overview)
