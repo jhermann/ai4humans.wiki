@@ -5,6 +5,6 @@
         }
     ],
     "settings": {
-        "window.title": "AI4Humans Wiki · AI Prompts & Know-How"
+        "window.title": "${activeEditorShort} • AI4Humans Wiki • AI Prompts & Know-How"
     }
 }
